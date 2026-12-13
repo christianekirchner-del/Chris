@@ -1,0 +1,35 @@
+.signup-screen {
+  background: var(--deep);
+  color: var(--cream);
+  padding: clamp(24px, 8vw, 100px) 20px;
+}
+.signup-card {
+  width: min(100%, 42rem);
+  margin-inline: auto;
+  padding: clamp(20px, 5vw, 42px);
+  border: 1px solid #faf6ee44;
+  border-radius: 16px;
+  background: var(--ink);
+}
+.signup-card h1 { font-size: clamp(2.6rem, 8vw, 4rem); }
+.signup-card p, .signup-card form { margin-top: 16px; }
+.signup-card .eyebrow { margin-top: 0; }
+.signup-card input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 8px 12px;
+  margin-top: 6px;
+  border: 1px solid var(--sand);
+  border-radius: 6px;
+  font: inherit;
+}
+.signup-card button { margin-top: 16px; }
+.signup-card button:disabled { opacity: .7; cursor: wait; }
+.signup-table { margin-top: 20px; }
+.signup-table table { width: 100%; text-align: left; border-collapse: collapse; }
+.signup-table th, .signup-table td {
+  padding: 9px 5px;
+  border-bottom: 1px solid #faf6ee44;
+  overflow-wrap: anywhere;
+}
