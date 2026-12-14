@@ -238,3 +238,18 @@ footer li+li{margin-top:7px}
   height: auto;
   aspect-ratio: 16 / 9;
 }
+
+.ki-image { position: relative; }
+.ki-label {
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  left: 10px;
+  max-width: calc(100% - 20px);
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #0d1929;
+  color: #faf6ee;
+  font: 650 .82rem/1.35 "DM Sans", sans-serif;
+  pointer-events: none;
+}
